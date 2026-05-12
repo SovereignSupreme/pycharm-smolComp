@@ -1,0 +1,74 @@
+{% extends 'base.html' %}
+{% block title %}smolComp | Home{% endblock %}
+{% block content %}
+<section class="hero grid-2">
+    <div>
+        <p class="section-kicker">Current exclusive exhibition</p>
+        <h1>Small-time artisans deserve a <span>front-row digital stage</span>.</h1>
+        <p class="lead">smolComp curates district-based art drops, limited exhibition windows, and beautifully catalogued handmade products that return with a new regional story every season.</p>
+        <div class="hero-actions">
+            <a class="button-primary" href="{{ url_for('catalogue') }}">Browse collection</a>
+            <a class="button-secondary" href="{{ url_for('sellers') }}">Meet artists</a>
+        </div>
+        <div class="stats-row">
+            <article><strong>07</strong><span>Days left in the current drop</span></article>
+            <article><strong>42</strong><span>Featured handcrafted works</span></article>
+            <article><strong>02</strong><span>Languages in MVP</span></article>
+        </div>
+    </div>
+    <div class="hero-card ornamental-card">
+        <p class="card-label">Featured district</p>
+        <h2>Channapatna Woodcraft Week</h2>
+        <p>Playful lacquerware, turned wooden toys, and heirloom utility pieces presented with artisan notes, origin, and timed availability.</p>
+        <div class="mini-stack">
+            <div><span>Region</span><strong>Ramanagara</strong></div>
+            <div><span>Theme</span><strong>Living craft</strong></div>
+            <div><span>Checkout</span><strong>UPI / Cards / COD</strong></div>
+        </div>
+    </div>
+</section>
+
+<section class="feature-band">
+    <article class="feature-card">
+        <p class="card-label">Why this exists</p>
+        <h3>Not another platform overload</h3>
+        <p>Artisans get spotlighted collections instead of being buried under endless mass listings.</p>
+    </article>
+    <article class="feature-card">
+        <p class="card-label">Curation</p>
+        <h3>Timed exhibitions</h3>
+        <p>Each regional drop opens for a short period, rests, and returns with a fresh district narrative.</p>
+    </article>
+    <article class="feature-card">
+        <p class="card-label">Access</p>
+        <h3>Designed for local reach</h3>
+        <p>Kannada and English support keeps the buying flow friendly for nearby communities first.</p>
+    </article>
+</section>
+
+<section class="content-panel grid-3">
+    <article class="soft-card tall-card">
+        <p class="section-kicker">Visual storefront</p>
+        <h3>Comprehensively categorized</h3>
+        <ul class="clean-list">
+            <li>Craft type, price, district, material, language, and exhibition status.</li>
+            <li>Editorial product cards with story-led descriptions.</li>
+            <li>Cart and checkout moments designed to feel premium but local.</li>
+        </ul>
+    </article>
+    <article class="soft-card tall-card accent-card">
+        <p class="section-kicker">Collector note</p>
+        <h3>Buy from a story, not a scroll dump.</h3>
+        <p>Each item is placed inside a richer cultural frame so the platform feels curated, respectful, and memorable.</p>
+    </article>
+    <article class="soft-card tall-card">
+        <p class="section-kicker">Trust</p>
+        <h3>Clear fulfilment signals</h3>
+        <ul class="clean-list">
+            <li>Secure payment badges.</li>
+            <li>Dispatch timelines visible on each product card.</li>
+            <li>Seller authenticity and region tagging.</li>
+        </ul>
+    </article>
+</section>
+{% endblock %}

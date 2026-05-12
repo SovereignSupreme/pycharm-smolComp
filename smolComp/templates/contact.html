@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% block title %}smolComp | Contact{% endblock %}
+{% block content %}
+<section class="page-hero compact-hero">
+    <p class="section-kicker">Contact</p>
+    <h1>Reach the curation and support team</h1>
+    <p class="lead narrow">A polished contact page for sellers, local partners, and district coordinators.</p>
+</section>
+
+<section class="contact-layout">
+    <article class="soft-card tall-card">
+        <h3>Write to us</h3>
+        <form class="contact-form">
+            <label>Name<input type="text" placeholder="Your name"></label>
+            <label>Email<input type="email" placeholder="hello@example.com"></label>
+            <label>Message<textarea rows="5" placeholder="Tell us about your region, artisan group, or inquiry"></textarea></label>
+            <button class="button-primary" type="button">Send inquiry</button>
+        </form>
+    </article>
+    <article class="ornamental-card tall-card">
+        <p class="card-label">Support window</p>
+        <h3>Manager contact</h3>
+        <div class="mini-stack contact-meta">
+            <div><span>Email</span><strong>curate@smolcomp.in</strong></div>
+            <div><span>District ops</span><strong>Mon-Sat · 10 AM - 6 PM</strong></div>
+            <div><span>Language</span><strong>English / ಕನ್ನಡ</strong></div>
+        </div>
+    </article>
+</section>
+{% endblock %}

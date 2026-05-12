@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% block title %}smolComp | Catalogue{% endblock %}
+{% block content %}
+<section class="page-hero compact-hero">
+    <p class="section-kicker">Catalogue</p>
+    <h1>Browse the current exhibition drop</h1>
+    <p class="lead narrow">Filter-ready layouts for craft lovers, local buyers, and exhibition managers who need products to feel organized, searchable, and special.</p>
+</section>
+
+<section class="catalogue-layout">
+    <aside class="filter-panel soft-card">
+        <h3>Refine</h3>
+        <div class="filter-group"><span>District</span><button>Ramanagara</button><button>Mysuru</button><button>Udupi</button></div>
+        <div class="filter-group"><span>Craft</span><button>Toys</button><button>Textiles</button><button>Ceramics</button></div>
+        <div class="filter-group"><span>Price</span><button>Under ₹500</button><button>₹500-₹2000</button><button>Premium</button></div>
+        <div class="filter-group"><span>Language</span><button>English</button><button>ಕನ್ನಡ</button></div>
+    </aside>
+
+    <div class="product-grid">
+        <article class="product-card">
+            <div class="product-art art-1"></div>
+            <div class="product-copy"><p class="card-label">Channapatna</p><h3>Lacquered toy set</h3><p>Hand-turned, child-safe display toys in festival colors.</p><div class="product-row"><strong>₹1,250</strong><span>6 left</span></div></div>
+        </article>
+        <article class="product-card">
+            <div class="product-art art-2"></div>
+            <div class="product-copy"><p class="card-label">Ilkal</p><h3>Temple border stole</h3><p>Soft weave with elegant contrast for gifting and daily wear.</p><div class="product-row"><strong>₹1,980</strong><span>New drop</span></div></div>
+        </article>
+        <article class="product-card">
+            <div class="product-art art-3"></div>
+            <div class="product-copy"><p class="card-label">Terracotta</p><h3>Earth-fired lamp pair</h3><p>Warm-finish decor with a gentle handcrafted silhouette.</p><div class="product-row"><strong>₹760</strong><span>Bestseller</span></div></div>
+        </article>
+        <article class="product-card">
+            <div class="product-art art-4"></div>
+            <div class="product-copy"><p class="card-label">Bidri inspired</p><h3>Inlay keepsake box</h3><p>Decorative tabletop object with rich heirloom appeal.</p><div class="product-row"><strong>₹2,450</strong><span>Limited</span></div></div>
+        </article>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}smolComp{% endblock %}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header glass-shell">
+        <div class="brand-lockup">
+            <div class="brand-mark">SC</div>
+            <div>
+                <p class="eyebrow">Regional artisan marketplace</p>
+                <a href="{{ url_for('index') }}" class="brand-name">smolComp</a>
+            </div>
+        </div>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+            <a href="{{ url_for('index') }}" class="nav-link {% if page == 'home' %}active{% endif %}">Home</a>
+            <a href="{{ url_for('catalogue') }}" class="nav-link {% if page == 'catalogue' %}active{% endif %}">Catalogue</a>
+            <a href="{{ url_for('sellers') }}" class="nav-link {% if page == 'sellers' %}active{% endif %}">Artists</a>
+            <a href="{{ url_for('blog') }}" class="nav-link {% if page == 'blog' %}active{% endif %}">Projects</a>
+            <a href="{{ url_for('about') }}" class="nav-link {% if page == 'about' %}active{% endif %}">About</a>
+            <a href="{{ url_for('contact') }}" class="nav-link {% if page == 'contact' %}active{% endif %}">Contact</a>
+            <a href="{{ url_for('account') }}" class="nav-link {% if page == 'account' %}active{% endif %}">Account</a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="lang-pill" type="button">EN | ಕನ್ನಡ</button>
+            <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode">☾</button>
+        </div>
+    </header>
+
+    <main id="main-content" class="page-wrap">
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="site-footer">
+        <div>
+            <p class="footer-brand">smolComp</p>
+            <p class="footer-copy">Limited-time regional exhibitions for handmade art, craft, and local stories.</p>
+        </div>
+        <div class="footer-meta">
+            <span>MVP district-first</span>
+            <span>Secure storefront concept</span>
+            <span>Bilingual ready</span>
+        </div>
+    </footer>
+
+    <script>
+        (function(){
+            const toggle = document.querySelector('[data-theme-toggle]');
+            const root = document.documentElement;
+            let mode = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            root.setAttribute('data-theme', mode);
+            const paint = () => {
+                toggle.textContent = mode === 'dark' ? '☀' : '☾';
+                toggle.setAttribute('aria-label', `Switch to ${mode === 'dark' ? 'light' : 'dark'} mode`);
+            };
+            paint();
+            toggle?.addEventListener('click', () => {
+                mode = mode === 'dark' ? 'light' : 'dark';
+                root.setAttribute('data-theme', mode);
+                paint();
+            });
+        })();
+    </script>
+</body>
+</html>

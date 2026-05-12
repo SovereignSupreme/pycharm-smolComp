@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% block title %}smolComp | Account{% endblock %}
+{% block content %}
+<section class="page-hero compact-hero">
+    <p class="section-kicker">Account</p>
+    <h1>Personal space for buyers and managers</h1>
+    <p class="lead narrow">A stylish account shell with language choice, current cart state, saved items, and exhibition alerts.</p>
+</section>
+
+<section class="account-layout">
+    <article class="soft-card tall-card">
+        <h3>Preferences</h3>
+        <div class="preference-list">
+            <div><span>Display language</span><strong>English / ಕನ್ನಡ</strong></div>
+            <div><span>Preferred district</span><strong>Ramanagara</strong></div>
+            <div><span>Alert mode</span><strong>Exhibition reminders on</strong></div>
+        </div>
+    </article>
+    <article class="ornamental-card tall-card">
+        <p class="card-label">Cart snapshot</p>
+        <h3>2 items in your current exhibition cart</h3>
+        <div class="mini-stack">
+            <div><span>Lacquered toy set</span><strong>₹1,250</strong></div>
+            <div><span>Earth-fired lamp pair</span><strong>₹760</strong></div>
+            <div><span>Total</span><strong>₹2,010</strong></div>
+        </div>
+        <a href="#" class="button-primary inline-btn">Proceed to checkout</a>
+    </article>
+</section>
+{% endblock %}

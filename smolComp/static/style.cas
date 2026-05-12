@@ -1,0 +1,107 @@
+:root {
+  --color-bg: #f9edf0;
+  --color-surface: #e6c8b7;
+  --color-accent: #c3955b;
+  --color-action: #ba6a36;
+  --color-contrast: #1c3934;
+  --color-ground: #261311;
+}
+
+/* Typography */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;700&display=swap');
+body {
+  margin: 0; padding: 0;
+  background: var(--color-bg);
+  color: var(--color-contrast);
+  font-family: 'Tunga', sans-serif;
+}
+html[lang="kn"] body {
+  font-family: 'Noto Sans Kannada', sans-serif;
+}
+h1, h2, h3 { color: var(--color-contrast); }
+
+/* Navbar */
+nav {
+  background: var(--color-contrast);
+  color: var(--color-bg);
+  padding: 1rem 2rem;
+  display: flex; justify-content: space-between; align-items: center;
+}
+nav a {
+  color: var(--color-bg);
+  margin: 0 0.5rem;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Hero Section */
+header.hero {
+  background: linear-gradient(120deg, var(--color-accent), var(--color-bg));
+  color: var(--color-contrast);
+  text-align: center;
+  padding: 3rem 1rem;
+}
+header.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Product Grid */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+  padding: 1rem 2rem;
+}
+.product-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-accent);
+  border-radius: 6px;
+  padding: 1rem;
+  transition: box-shadow 0.2s;
+}
+.product-card:hover {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.product-card img {
+  max-width: 100%;
+  border-radius: 4px;
+}
+
+/* Buttons */
+button.primary {
+  background: var(--color-action);
+  color: var(--color-bg);
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+button.primary:hover {
+  background: var(--color-accent);
+}
+
+/* Forms */
+form label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: bold;
+}
+input, textarea, select {
+  width: 100%; padding: 0.5rem;
+  margin-bottom: 1rem; border: 1px solid #aaa;
+  border-radius: 4px;
+}
+
+/* Footer */
+footer {
+  background: var(--color-ground);
+  color: var(--color-bg);
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+a:focus, button:focus, input:focus {
+  outline: 2px solid var(--color-accent);
+}
